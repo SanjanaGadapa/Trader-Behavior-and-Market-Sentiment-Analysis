@@ -1,0 +1,13 @@
+Direction,count
+Open Long,49895
+Close Long,48678
+Open Short,39741
+Close Short,36013
+Sell,19902
+Buy,16716
+Spot Dust Conversion,142
+Short > Long,70
+Long > Short,57
+Auto-Deleveraging,8
+Liquidated Isolated Short,1
+Settlement,1
